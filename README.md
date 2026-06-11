@@ -18,11 +18,6 @@
       <br />
       <img src="https://github-readme-streak-stats.herokuapp.com?user=zyqta&theme=tokyonight&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=E34C26&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=8B949E&dates=6E7681" />
     </td>
-    <td align="center" width="50%">
-      <h3>🎯 core</h3>
-      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-      <br /><br />
-  </tr>
 </table>
 
 <br />
