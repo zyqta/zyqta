@@ -9,21 +9,3 @@
 </p>
 
 <br />
-
-<!-- STATS SHOWCASE: SIDE-BY-SIDE -->
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=zyqta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9&count_private=true&include_all_commits=true" />
-      <br />
-      <img src="https://github-readme-streak-stats.herokuapp.com?user=zyqta&theme=tokyonight&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=E34C26&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=8B949E&dates=6E7681" />
-    </td>
-</table>
-
-<br />
-
-<p align="center">
-  <samp>
-    [ currently learning: C++20 · memory safety · low-level optimization ]
-  </samp>
-</p>
